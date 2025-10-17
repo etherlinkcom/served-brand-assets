@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: #262626;
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-6 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-1" y="-1" width="1920" height="1081"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="668.9" y1="674.83" x2="2152.25" y2="674.83" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38ff9c" stop-opacity=".35"/>
+      <stop offset=".26" stop-color="#31ab6e" stop-opacity=".21"/>
+      <stop offset=".53" stop-color="#2b6246" stop-opacity=".1"/>
+      <stop offset=".76" stop-color="#27352e" stop-opacity=".03"/>
+      <stop offset=".93" stop-color="#262626" stop-opacity="0"/>
+      <stop offset="1" stop-color="#262626" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="-1961.36" y1="-638.32" x2="2733.27" y2="4056.31" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="892.39" y1="1044.21" x2="-1422.92" y2="1044.21" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38ff9c" stop-opacity=".35"/>
+      <stop offset=".06" stop-color="#35dc89" stop-opacity=".29"/>
+      <stop offset=".18" stop-color="#2f9a65" stop-opacity=".19"/>
+      <stop offset=".32" stop-color="#2b6649" stop-opacity=".1"/>
+      <stop offset=".48" stop-color="#284235" stop-opacity=".05"/>
+      <stop offset=".66" stop-color="#262c29" stop-opacity=".01"/>
+      <stop offset=".93" stop-color="#262626" stop-opacity="0"/>
+      <stop offset="1" stop-color="#262626" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g id="Layer_1">
+    <rect class="cls-2" width="1920" height="1080"/>
+  </g>
+  <g id="Layer_2">
+    <g class="cls-6">
+      <path class="cls-5" d="M992.37,1416.5c-82.78,0-165.56-31.59-228.72-94.75-126.34-126.32-126.34-331.12,0-457.44L1600.05,27.91c126.32-126.32,331.12-126.32,457.44,0,126.34,126.32,126.34,331.12,0,457.44l-836.4,836.4c-63.16,63.16-145.94,94.75-228.72,94.75Z"/>
+      <path class="cls-4" d="M385.95,5030.16c-1831.3,0-3321.16-1489.86-3321.16-3321.16S-1445.34-1612.16,385.95-1612.16,3707.11-122.3,3707.11,1709s-1489.86,3321.16-3321.16,3321.16ZM385.95-965.23c-1474.56,0-2674.22,1199.66-2674.22,2674.22S-1088.61,4383.22,385.95,4383.22s2674.22-1199.66,2674.22-2674.22S1860.52-965.23,385.95-965.23Z"/>
+      <path class="cls-3" d="M313.68,544.65c-578.22,41.51-1045.69,506.46-1084.9,1085.15-2.13,31.37-15.82,60.84-38.04,83.08l-469.84,470.5c-26.65,26.69-72.54,14.69-82.09-21.79-38.15-145.71-61.73-302.04-61.73-457.36,0-1000.05,813.59-1813.64,1813.64-1813.64,163,0,321.05,21.61,471.42,62.13,30.41,8.19,40.47,46.39,18.21,68.66l-485.63,485.88c-21.7,21.71-50.42,35.2-81.04,37.39Z"/>
+    </g>
+  </g>
+</svg>

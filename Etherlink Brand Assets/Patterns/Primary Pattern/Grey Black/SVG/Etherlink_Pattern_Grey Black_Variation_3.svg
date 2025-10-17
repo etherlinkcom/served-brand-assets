@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: #262626;
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-7 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-8 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-1" width="1920" height="1080"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="1475.3" y1="-141.26" x2="2618.89" y2="-141.26" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000" stop-opacity=".5"/>
+      <stop offset=".93" stop-color="#262626" stop-opacity="0"/>
+      <stop offset="1" stop-color="#262626" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="-552.5" y1="-1153.64" x2="3066.82" y2="2465.69" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000" stop-opacity=".5"/>
+      <stop offset=".93" stop-color="#262626" stop-opacity="0"/>
+      <stop offset="1" stop-color="#262626" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="965.93" y1="934.95" x2="-31.58" y2="1932.46" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000" stop-opacity=".5"/>
+      <stop offset=".93" stop-color="#262626" stop-opacity="0"/>
+      <stop offset="1" stop-color="#262626" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="804.17" y1="191.07" x2="274.91" y2="-338.19" gradientUnits="userSpaceOnUse">
+      <stop offset=".21" stop-color="#000" stop-opacity=".5"/>
+      <stop offset=".93" stop-color="#262626" stop-opacity="0"/>
+      <stop offset="1" stop-color="#262626" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="1713.74" y1="1102.86" x2="2243" y2="1632.13" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000" stop-opacity=".5"/>
+      <stop offset=".93" stop-color="#262626" stop-opacity="0"/>
+      <stop offset="1" stop-color="#262626" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g id="Layer_1">
+    <rect class="cls-2" x="0" width="1920" height="1080"/>
+  </g>
+  <g id="Layer_2">
+    <g class="cls-8">
+      <g>
+        <path class="cls-7" d="M1724.68,430.53c-63.82,0-127.64-24.35-176.33-73.05-97.4-97.39-97.4-255.28,0-352.66l644.83-644.83c97.39-97.39,255.28-97.39,352.66,0,97.4,97.39,97.4,255.28,0,352.66l-644.83,644.83c-48.69,48.69-112.51,73.05-176.33,73.05Z"/>
+        <path class="cls-6" d="M1257.16,3216.48c-1411.84,0-2560.45-1148.61-2560.45-2560.45S-154.68-1904.42,1257.16-1904.42,3817.61-755.81,3817.61,656.03s-1148.61,2560.45-2560.45,2560.45ZM1257.16-1405.67c-1136.82,0-2061.69,924.88-2061.69,2061.69S120.34,2717.72,1257.16,2717.72,3318.85,1792.84,3318.85,656.03,2393.98-1405.67,1257.16-1405.67Z"/>
+        <path class="cls-5" d="M144.76,2005.51c-63.82,0-127.64-24.34-176.33-73.03-97.39-97.39-97.4-255.29-.01-352.68l644.83-644.84c97.39-97.39,255.29-97.4,352.68-.01,97.39,97.39,97.4,255.29.01,352.68l-644.83,644.84c-48.69,48.69-112.53,73.05-176.34,73.05Z"/>
+        <path class="cls-4" d="M1201.44-241.62c-445.78,32-806.18,390.46-836.4,836.6-1.64,24.18-12.2,46.9-29.32,64.05L-26.51,1021.75c-20.54,20.57-55.93,11.32-63.29-16.8-29.41-112.34-47.59-232.86-47.59-352.6,0-770.99,627.24-1398.23,1398.23-1398.23,125.67,0,247.51,16.66,363.44,47.9,23.44,6.32,31.2,35.76,14.04,52.93l-374.4,374.59c-16.73,16.74-38.87,27.13-62.47,28.83Z"/>
+        <path class="cls-3" d="M2175.27,643.12l374.59-374.4c17.17-17.16,46.62-9.4,52.93,14.04,31.23,115.93,47.9,237.78,47.9,363.44,0,770.99-627.24,1398.23-1398.23,1398.23-119.74,0-240.26-18.18-352.6-47.59-28.13-7.36-37.37-42.75-16.8-63.29l362.73-362.22c17.15-17.13,39.87-27.69,64.05-29.32,446.14-30.23,804.6-390.63,836.6-836.4,1.69-23.61,12.09-45.74,28.83-62.47Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 64 64">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: #5c72fa;
+      }
+
+      .cls-3 {
+        fill: #5c72fa;
+      }
+
+      .cls-4 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-1" x=".02" y=".02" width="63.96" height="63.96"/>
+    </clipPath>
+  </defs>
+  <g class="cls-4">
+    <path class="cls-2" d="M32,63.98C14.37,63.98.02,49.63.02,32S14.37.02,32,.02s31.98,14.34,31.98,31.98-14.34,31.98-31.98,31.98ZM32,6.1c-14.28,0-25.9,11.62-25.9,25.9s11.62,25.9,25.9,25.9,25.9-11.62,25.9-25.9S46.28,6.1,32,6.1Z"/>
+  </g>
+  <path class="cls-3" d="M32,50.22c2.21,0,4-1.79,4-4s-1.79-4-4-4-4,1.79-4,4,1.79,4,4,4"/>
+  <path class="cls-3" d="M28.82,34.97v-18.01c0-1.76,1.43-3.18,3.18-3.18s3.18,1.43,3.18,3.18v18.01c0,1.76-1.43,3.18-3.18,3.18s-3.18-1.43-3.18-3.18Z"/>
+</svg>
